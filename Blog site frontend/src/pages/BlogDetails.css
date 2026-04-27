@@ -1,0 +1,11 @@
+.blog-details {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+.details-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}

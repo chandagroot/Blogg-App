@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #dbeafe, #f8fafc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Container */
+.signup-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Signup Box */
+.signup-box {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(14px);
+  padding: 40px 35px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.signup-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Heading */
+.signup-box h1 {
+  margin-bottom: 25px;
+  color: #0f172a;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+/* Inputs */
+.signup-box input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+.signup-box input:focus {
+  border-color: #f59e0b;
+  background: white;
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.25);
+}
+
+/* Button */
+.signup-box button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signup-box button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 18px rgba(249, 115, 22, 0.3);
+}
+
+/* Optional text/link */
+.signup-box p {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.signup-box a {
+  color: #f97316;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-box a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .signup-box {
+    padding: 30px 20px;
+    border-radius: 16px;
+  }
+
+  .signup-box h1 {
+    font-size: 24px;
+  }
+
+  .signup-box input,
+  .signup-box button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
